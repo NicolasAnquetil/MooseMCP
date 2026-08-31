@@ -26,14 +26,18 @@ MooseMCPBuiltInRegistrationTest >> testMooseToolsGroupedTogetherAsMoose [
 		               detect: [ :each | each key = 'moose' ]
 		               ifNone: [ self fail ]) value.
 	self assert: mooseGroup asSet equals: {
-			MMCPToolListModels.
-			MMCPToolGetEntity.
-			MMCPToolGetRelationships.
-			MMCPToolGetMetrics.
-			MMCPToolRenderVisualization.
-			MMCPToolQuery.
+			MMCPToolCheckRelation.
 			MMCPToolFilterSet.
-			MMCPToolTraverse.
+			MMCPToolGetEntity.
+			MMCPToolGetMetrics.
+			MMCPToolGetRelationships.
+			MMCPToolListModels.
 			MMCPToolMaterialize.
-			MMCPToolRemoveSet } asSet
+			MMCPToolNavigateContainment.
+			MMCPToolNavigateDependencies.
+			MMCPToolQuery.
+			MMCPToolRemoveSet.
+			MMCPToolRenderVisualization.
+			MMCPToolRollupToContainer.
+			MMCPToolTraverse } asSet
 ]
