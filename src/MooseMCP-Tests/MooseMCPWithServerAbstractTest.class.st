@@ -19,12 +19,13 @@ MooseMCPWithServerAbstractTest >> registerMooseMCPTools [
 
 { #category : 'running' }
 MooseMCPWithServerAbstractTest >> setUp [
+
 	super setUp.
 
 	mcpServer := MCP new
-		monitoringExportDirectory: nil;
-		useContentAndStructuredContentToolResponses;
-		yourself.
+		             observabilityExportDirectory: nil;
+		             useContentAndStructuredContentToolResponses;
+		             yourself.
 	self registerMooseMCPTools
 ]
 
