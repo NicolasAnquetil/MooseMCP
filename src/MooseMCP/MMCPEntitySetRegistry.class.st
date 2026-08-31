@@ -13,8 +13,9 @@ Class {
 	#classInstVars : [
 		'Default'
 	],
-	#category : 'MooseMCP',
-	#package : 'MooseMCP'
+	#category : 'MooseMCP-Server',
+	#package : 'MooseMCP',
+	#tag : 'Server'
 }
 
 { #category : 'instance creation' }
