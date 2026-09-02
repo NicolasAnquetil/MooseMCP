@@ -16,9 +16,8 @@ Class {
 MooseMCPToolDispatchTest >> rpcCall: aToolName with: someArguments [
 
 	| result structuredContent |
-
 	result := mcpServer rpcToolCall: 'tool_call' withParams: {
-			          (#toolName -> aToolName).
+			          (#name -> aToolName).
 			          (#arguments -> someArguments) } asDictionary.
 	structuredContent := result at: #structuredContent.
 	self
