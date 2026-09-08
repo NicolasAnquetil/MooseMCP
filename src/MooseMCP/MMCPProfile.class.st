@@ -1,8 +1,9 @@
 Class {
 	#name : 'MMCPProfile',
 	#superclass : 'MCPProfile',
-	#category : 'MooseMCP',
-	#package : 'MooseMCP'
+	#category : 'MooseMCP-Server',
+	#package : 'MooseMCP',
+	#tag : 'Server'
 }
 
 { #category : 'accessing' }

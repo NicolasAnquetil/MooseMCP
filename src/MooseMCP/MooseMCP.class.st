@@ -1,8 +1,9 @@
 Class {
 	#name : 'MooseMCP',
 	#superclass : 'MCP',
-	#category : 'MooseMCP',
-	#package : 'MooseMCP'
+	#category : 'MooseMCP-Server',
+	#package : 'MooseMCP',
+	#tag : 'Server'
 }
 
 { #category : 'initialization' }

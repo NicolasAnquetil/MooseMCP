@@ -4,9 +4,9 @@ A MCPLocalObservabilityBackend that additionally logs the input parameters of ea
 Class {
 	#name : 'MooseMCPParamsObservabilityBackend',
 	#superclass : 'MCPLocalObservabilityBackend',
-	#category : 'MooseMCP-Observability',
+	#category : 'MooseMCP-Server',
 	#package : 'MooseMCP',
-	#tag : 'Observability'
+	#tag : 'Server'
 }
 
 { #category : 'initialization' }
