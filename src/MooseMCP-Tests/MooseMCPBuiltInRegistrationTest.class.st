@@ -31,6 +31,7 @@ MooseMCPBuiltInRegistrationTest >> testMooseToolsGroupedTogetherAsMoose [
 			MMCPToolGetEntity.
 			MMCPToolGetMetrics.
 			MMCPToolGetRelationships.
+			MMCPToolGetSource.
 			MMCPToolListModels.
 			MMCPToolMaterialize.
 			MMCPToolNavigateContainment.
