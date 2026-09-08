@@ -9,6 +9,13 @@ Class {
 	#tag : 'Observability'
 }
 
+{ #category : 'initialization' }
+MooseMCPParamsObservabilityBackend >> initialize [
+
+	super initialize.
+	self exportDirectory: self class defaultExportDirectory
+]
+
 { #category : 'private - logging' }
 MooseMCPParamsObservabilityBackend >> parametersLogStringFor: inputObject [
 
