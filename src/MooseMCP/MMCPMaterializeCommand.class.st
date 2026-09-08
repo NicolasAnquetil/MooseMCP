@@ -12,7 +12,7 @@ Class {
 { #category : 'executing' }
 MMCPMaterializeCommand >> execute [
 
-	| setId offset limit fields entities ordered from to page |
+	| setId offset limit fields entities from to page |
 	setId := self request stringArgumentNamed: 'setId'.
 	offset := self request
 		          nonNegativeIntegerArgumentNamed: 'offset'
@@ -23,19 +23,18 @@ MMCPMaterializeCommand >> execute [
 	fields := self request
 		          stringCollectionArgumentNamed: 'fields'
 		          default: #( 'name' 'qualifiedName' 'type' ).
-	entities := self entitiesForSetId: setId.
-	ordered := entities asOrderedCollection.
-	from := offset + 1 min: ordered size + 1.
-	to := offset + limit min: ordered size.
+	entities := (self entitiesForSetId: setId)  asOrderedCollection.
+	from := offset + 1 min: entities size + 1.
+	to := offset + limit min: entities size.
 	page := from > to
 		        ifTrue: [ #(  ) ]
-		        ifFalse: [ ordered copyFrom: from to: to ].
+		        ifFalse: [ entities copyFrom: from to: to ].
 	^ Dictionary new
 		  at: 'items'
 		  put:
 			  (page collect: [ :e | self materializeEntity: e fields: fields ])
 				  asArray;
-		  at: 'total' put: ordered size;
+		  at: 'total' put: entities size;
 		  yourself
 ]
 
