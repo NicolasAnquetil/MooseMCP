@@ -17,7 +17,7 @@ Metacello new
 
 The instructions for running it are the same as for Pharo MCP:
 ```st
-mcp := MCP new.
+mcp := MooseMCP new.
 mcp port: 4000.
 mcp start.
 ```
